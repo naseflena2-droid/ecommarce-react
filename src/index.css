@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-md bg-brand-600 px-5 py-2.5 font-semibold text-white hover:bg-brand-700 transition;
+  }
+
+  .btn-outline {
+    @apply rounded-md border border-brand-600 px-5 py-2.5 font-semibold text-brand-600 hover:bg-brand-50 transition;
+  }
+
+  .btn-danger {
+    @apply rounded-md bg-red-600 px-5 py-2.5 font-semibold text-white hover:bg-red-700 transition;
+  }
+
+  .input {
+    @apply w-full rounded-md border border-gray-300 px-4 py-3 outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500;
+  }
+
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4;
+  }
+}
